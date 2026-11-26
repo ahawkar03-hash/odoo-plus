@@ -1,0 +1,14 @@
+
+Installation Directory: C:\New folder\PostgreSQL
+Server Installation Directory: C:\New folder\PostgreSQL
+Data Directory: C:\New folder\PostgreSQL\data
+Database Port: 5432
+Database Superuser: hawkar
+Operating System Account: openpgsvc
+Database Service: PostgreSQL_For_Odoo
+Command Line Tools Installation Directory: C:\New folder\PostgreSQL
+pgAdmin4 Installation Directory: C:\New folder\PostgreSQL\pgAdmin 4
+Stack Builder Installation Directory: C:\New folder\PostgreSQL\stackbuilder
+Installation Log: ***unknown variable installationlogfile***
+===== Installation completed at: 2026-11-25(YYYY-MM-DD) - 23:36:03(HH:MM:SS) =====
+                            
